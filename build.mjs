@@ -2,14 +2,13 @@
 //
 // Each file in src/pages/ starts with a JSON comment holding its metadata, then the page's <main> content:
 //   <!--{
-//     "path": "/servicios/", "title": "...", "description": "...", "nav": "servicios",
-//     "crumbs": [["Inicio", "/"], ["Servicios"]],          breadcrumb trail (HTML + BreadcrumbList)
-//     "faq": [{"q": "...", "a": "..."}],                  rendered where the body says {{faq}} (HTML + FAQPage)
-//     "faqTitle": "...", "faqMist": true,                 optional heading and tinted background for that FAQ block
-//     "pageType": "AboutPage",                            schema.org WebPage subtype (default WebPage)
-//     "schema": [{...}]                                   extra JSON-LD nodes for this page
+//     "path": "/trabaje-con-nosotros/", "title": "...", "description": "...",
+//     "crumbs": [["Inicio", "/"], ["Trabaje con nosotros"]],   breadcrumb trail (HTML + BreadcrumbList)
+//     "priority": "0.5",                                       sitemap priority (default 0.7)
+//     "noindex": true                                          keep the page out of search engines
 //   }-->
 // The shared head, header and footer come from src/partials/ and wrap every page.
+// Values like {{phone}} in a page or partial are filled from CONFIG below.
 // The build also writes sitemap.xml, llms.txt and llms-full.txt.
 
 import { readFileSync, writeFileSync, mkdirSync, readdirSync } from 'node:fs';
@@ -20,10 +19,9 @@ const ROOT = dirname(new URL(import.meta.url).pathname);
 const SITE = 'https://www.datatech.com.ar';
 const TODAY = new Date().toISOString().slice(0, 10);
 
-// Links that live outside this site. The client area runs on Datatech's existing server.
+// Contact details and outside links used across the pages.
 const CONFIG = {
-  clientArea: 'https://www.datatech.com.ar/jornada_de_actualizacion.asp',
-  // Link to the ISO 9001:2015 certificate PDF. Leave empty to show the text without a link.
+  // ISO 9001:2015 certificate PDF. Leave empty to show the certification without a link.
   isoCert: 'https://www.datatech.com.ar/documentaciones/datatECH%20S.A.%209001%20iram.pdf',
   phone: '(54-11) 4374-1002',
   phoneHref: 'tel:+541143741002',
@@ -75,19 +73,6 @@ function crumbsHtml(crumbs) {
   return `<ol class="crumbs" aria-label="Ubicación">${items.join('')}</ol>`;
 }
 
-function faqHtml(faq, title, mist) {
-  if (!faq) return '';
-  const items = faq.map((f, i) =>
-    `<details class="faq-item"${i === 0 ? ' open' : ''}><summary><h3>${esc(f.q)}</h3></summary><div class="faq-a"><p>${esc(f.a)}</p></div></details>`).join('\n      ');
-  return `<section class="section faq-section${mist ? ' section-mist' : ''}" aria-labelledby="faq-title">
-  <div class="container faq-grid">
-    <div class="section-head"><div><span class="eyebrow">Preguntas frecuentes</span><h2 class="h2" id="faq-title">${title || 'Preguntas <b>frecuentes</b>'}</h2></div></div>
-    <div class="faq">
-      ${items}
-    </div>
-  </div>
-</section>`;
-}
 
 function jsonLd(meta, url) {
   const graph = [ORG, WEBSITE];
@@ -104,19 +89,6 @@ function jsonLd(meta, url) {
     });
   }
   graph.push(page);
-  if (meta.faq) {
-    graph.push({
-      '@type': 'FAQPage', '@id': url + '#preguntas', url, inLanguage: 'es-AR', isPartOf: { '@id': url + '#pagina' },
-      mainEntity: meta.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
-    });
-  }
-  if (meta.article) {
-    graph.push({
-      '@type': 'Article', '@id': url + '#articulo', headline: meta.h1 || meta.title, description: meta.description, inLanguage: 'es-AR',
-      mainEntityOfPage: { '@id': url + '#pagina' }, datePublished: meta.article.published, dateModified: meta.article.modified || meta.article.published,
-      author: { '@type': 'Organization', name: 'Equipo Datatech', url: SITE + '/empresa/' }, publisher: { '@id': ORG['@id'] }, image: SITE + '/og.jpg',
-    });
-  }
   for (const node of meta.schema || []) graph.push(node['@type'] === 'Service' || node['@type'] === 'SoftwareApplication' ? { provider: { '@id': ORG['@id'] }, ...node } : node);
   return `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph })}</script>\n`;
 }
@@ -142,7 +114,6 @@ for (const file of pages) {
   if (!m) throw new Error(`${file}: missing metadata comment`);
   const meta = JSON.parse(m[1]);
   const body = src.slice(m[0].length);
-  const nav = meta.nav || '';
   const url = SITE + (meta.path === '/404' ? '/404.html' : meta.path);
   const vars = {
     ...CONFIG,
@@ -154,15 +125,9 @@ for (const file of pages) {
     jsv: version.js,
     robots: meta.noindex ? 'noindex' : 'index, follow, max-image-preview:large',
     jsonld: meta.noindex ? '' : jsonLd(meta, url),
-    flow: partials.flow,
-    cta: fill(partials.cta, CONFIG),
     isoLink: CONFIG.isoCert ? `<a class="iso-link" href="${CONFIG.isoCert}" target="_blank" rel="noopener">Ver certificado</a>` : '',
     crumbs: crumbsHtml(meta.crumbs),
-    faq: faqHtml(meta.faq, meta.faqTitle, meta.faqMist),
   };
-  for (const key of ['soluciones', 'servicios', 'casos', 'empresa', 'contacto']) {
-    vars[`cur_${key}`] = nav === key ? ' aria-current="page"' : '';
-  }
   const main = fill(body, vars);
   if (/\{\{\w+\}\}/.test(main)) throw new Error(`${file}: unfilled placeholder ${main.match(/\{\{\w+\}\}/)[0]}`);
   const html = fill(partials.head, vars) + fill(partials.header, vars) + '<main id="contenido">\n' + main + '</main>\n' + fill(partials.footer, vars);
@@ -183,7 +148,7 @@ writeFileSync(
 );
 
 // llms.txt (https://llmstxt.org): a short, link-rich summary for AI assistants; llms-full.txt has every page as text.
-const group = (pred) => built.filter(pred).map((p) => `- [${p.meta.title.replace(/ · Datatech$/, '')}](${p.url}): ${p.meta.description}`).join('\n');
+const pageList = built.map((p) => `- [${p.meta.title.replace(/ · Datatech$/, '')}](${p.url}): ${p.meta.description}`).join('\n');
 const intro = `# Datatech S.A.
 
 > Empresa argentina de software de gestión para instituciones de salud. Con sede en Buenos Aires y más de 40 años en la industria de la salud. Desarrolla sistemas para hospitales y sanatorios, laboratorios de análisis clínicos, centros de diagnóstico y empresas de medicina prepaga, y presta servicios de implementación, capacitación, soporte y desarrollo. Más de 600 establecimientos asistenciales usan sus sistemas. Certificación de calidad ISO 9001:2015.
@@ -193,14 +158,10 @@ No confundir con otras empresas llamadas Datatech de otros países o rubros: est
 Contacto: Av. Córdoba 1184, 5º piso (C1055AAO), Ciudad Autónoma de Buenos Aires, Argentina. Teléfono (54-11) 4374-1002. Sitio: ${SITE}/
 `;
 writeFileSync(join(ROOT, 'public/llms.txt'), `${intro}
-## Soluciones
+## Páginas
 
-${group((p) => p.meta.path.startsWith('/soluciones/'))}
+${pageList}
 
-## Empresa y servicios
-
-${group((p) => !p.meta.path.startsWith('/soluciones/') && !p.meta.path.startsWith('/recursos/') && p.meta.path !== '/')}
-${built.some((p) => p.meta.path.startsWith('/recursos/')) ? `\n## Guías\n\n${group((p) => p.meta.path.startsWith('/recursos/'))}\n` : ''}
 ## Optional
 
 - [Versión completa en texto](${SITE}/llms-full.txt): el contenido de todas las páginas en texto plano.

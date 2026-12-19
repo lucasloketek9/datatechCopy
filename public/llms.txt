@@ -6,12 +6,9 @@ No confundir con otras empresas llamadas Datatech de otros países o rubros: est
 
 Contacto: Av. Córdoba 1184, 5º piso (C1055AAO), Ciudad Autónoma de Buenos Aires, Argentina. Teléfono (54-11) 4374-1002. Sitio: https://www.datatech.com.ar/
 
-## Soluciones
+## Páginas
 
-
-
-## Empresa y servicios
-
+- [Software de gestión para instituciones de salud](https://www.datatech.com.ar/): Software de gestión para hospitales, sanatorios, laboratorios, centros de diagnóstico y prepagas. Más de 40 años en salud y más de 600 instituciones.
 - [Trabaje con nosotros](https://www.datatech.com.ar/trabaje-con-nosotros/): Deje sus datos y su CV en Datatech para futuras búsquedas en el desarrollo de software de gestión para sanatorios, clínicas, laboratorios y prepagas.
 
 ## Optional
