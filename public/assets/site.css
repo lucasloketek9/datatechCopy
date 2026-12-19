@@ -653,3 +653,57 @@ span.nav-client:hover { text-decoration: none; }
   .sup-card { grid-column: span 2; }
   .sup-card:nth-child(n + 4) { grid-column: span 3; }
 }
+
+/* ------------------------------------------------------------------
+   Less template, more print: quieter shapes, rules instead of boxes,
+   one weight per heading, no decorative dots, arrows or glows.
+   ------------------------------------------------------------------ */
+:root { --r-sm: 4px; --r-md: 6px; --r-lg: 10px; --rule-strong: rgba(12, 27, 43, .22); }
+
+/* Type */
+.kicker { max-width: 40ch; margin-bottom: 22px; font-size: 16px; line-height: 1.5; color: var(--slate); }
+.h2 { font-weight: 500; letter-spacing: -.022em; }
+.h2 b { font-weight: inherit; }
+
+/* Each section opens with a ruled line, like a printed brochure */
+.section > .container { position: relative; padding-top: clamp(28px, 3vw, 40px); }
+.section > .container::before { content: ""; position: absolute; top: 0; left: max(var(--gutter), env(safe-area-inset-left, 0px)); right: max(var(--gutter), env(safe-area-inset-right, 0px)); height: 1px; background: var(--rule-strong); }
+.section-ink > .container::before { background: rgba(255, 255, 255, .18); }
+.section-head, .mod-head, .sup-head { margin-bottom: clamp(28px, 3.5vw, 44px); }
+.mod-head .lead, .section-head .lead { margin-top: 14px; }
+
+/* Links and small marks */
+.link-arrow::after { content: none; }
+.link-arrow { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.dot-title { display: block; }
+.dot-title::before { content: none; }
+.iso-link { display: inline-block; margin-top: 4px; color: var(--teal); text-underline-offset: 3px; }
+.footer-cta { text-decoration: underline; text-underline-offset: 4px; }
+.btn { border-radius: var(--r-sm); }
+
+/* Hero: the logo shape, large and cropped by the panel */
+.hero-art { position: relative; display: block; background: linear-gradient(170deg, #143448 0%, var(--ink) 75%); }
+.hero-media .hero-art img { position: absolute; width: 74%; right: -16%; bottom: -24%; transform: none; filter: none; opacity: .95; }
+.modules { box-shadow: none; border: 1px solid var(--rule); border-radius: var(--r-md); }
+.modules h2 { font-size: 14px; letter-spacing: 0; text-transform: none; color: var(--ink); }
+.chips { display: block; font-size: 15px; line-height: 1.6; color: var(--slate); }
+.chips li { display: inline; padding: 0; background: none; border-radius: 0; font-size: inherit; font-weight: 400; }
+.chips li::before { content: none; }
+.chips li:not(:last-child)::after { content: ", "; }
+.chips li:last-child::after { content: "."; }
+@media (max-width: 900px) { .hero-media .hero-art img { width: 52%; right: -8%; bottom: -30%; } }
+
+/* Lists of points: columns under a rule, no cards */
+.policy { gap: 34px 56px; }
+.policy li { padding: 18px 0 0; background: none; border: 0; border-top: 1px solid var(--rule-strong); border-radius: 0; }
+.sup-grid { gap: 34px 48px; }
+.sup-card { padding: 18px 0 0; background: none; border: 0; border-top: 1px solid var(--rule-strong); border-radius: 0; }
+.sup-card::before { content: none; }
+.sol-card, .section-mist .sol-card { padding: 18px 0 0; background: none; border-top: 1px solid var(--rule-strong); border-radius: 0; }
+.sol-card:hover, .section-mist .sol-card:hover { background: none; box-shadow: none; }
+.sol-card .tags { border-top: 0; padding-top: 6px; font-weight: 400; color: var(--slate-2); }
+.phases { gap: 34px 48px; }
+.phase { padding: 18px 0 0; background: none; border: 0; border-top: 1px solid var(--rule-strong); border-radius: 0; }
+.phase .n { font: 500 15px/1 var(--f-display); letter-spacing: 0; text-transform: none; color: var(--slate-2); }
+.iso-link { display: block; width: fit-content; }
+.prod-group-title { font: 600 15px/1.3 var(--f-display); letter-spacing: 0; text-transform: none; color: var(--ink); padding-bottom: 6px; }

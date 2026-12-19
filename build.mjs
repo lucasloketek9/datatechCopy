@@ -156,7 +156,7 @@ for (const file of pages) {
     jsonld: meta.noindex ? '' : jsonLd(meta, url),
     flow: partials.flow,
     cta: fill(partials.cta, CONFIG),
-    isoLink: CONFIG.isoCert ? ` · <a class="inline" href="${CONFIG.isoCert}" target="_blank" rel="noopener">Ver certificado</a>` : '',
+    isoLink: CONFIG.isoCert ? `<a class="iso-link" href="${CONFIG.isoCert}" target="_blank" rel="noopener">Ver certificado</a>` : '',
     crumbs: crumbsHtml(meta.crumbs),
     faq: faqHtml(meta.faq, meta.faqTitle, meta.faqMist),
   };

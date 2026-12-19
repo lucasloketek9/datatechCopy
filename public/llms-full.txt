@@ -13,7 +13,7 @@ URL: https://www.datatech.com.ar/
 Título: Software de gestión para instituciones de salud · Datatech
 Resumen: Sistema de gestión para hospitales, sanatorios, laboratorios, centros de diagnóstico y prepagas. Receta electrónica por e-mail o WhatsApp. Más de 40 años en la industria de la salud.
 
-Software de gestión para instituciones de salud · Más de 40 años de experiencia
+Software de gestión para instituciones de salud, con más de 40 años de experiencia.
 
 # Soluciones integrales para la salud, desarrolladas por especialistas.
 
@@ -43,9 +43,8 @@ Ver soluciones
 
 +40años en la industria de la salud
 
-ISO 9001:2015certificación de calidad · Ver certificado
+ISO 9001:2015certificación de calidadVer certificado
 
-Política de la calidad
 ## Cuatro compromisos
 
 -
@@ -64,7 +63,6 @@ Poner la máxima atención y recursos en la capacitación y formación de nuestr
 ### Mejora continua
 Sostener un firme compromiso con la mejora continua de nuestros procesos, servicios y productos, así como del Sistema de Gestión de la Calidad.
 
-Por qué Datatech
 ## Automatización de los procesos, de manera ágil y controlada.
 
 ### Una sola plataforma
@@ -84,8 +82,6 @@ Cada dato acompaña al paciente desde el turno hasta la atención y su auditorí
 
 ### Soporte especializado
 Un equipo con mucha experiencia, que conoce la asistencia sanitaria y aporta soluciones para optimizar el día a día de la institución, combinando atención ágil y multicanal, con certificación ISO 9001.
-
-Funcionalidades
 
 ## Qué hace el sistema.
 
@@ -138,8 +134,6 @@ Distintas funcionalidades para cada entidad.
 - Información de gestión
 - Administración de quirófanos
 - Interoperabilidad
-
-Productos
 
 ## Productos y dispositivos.
 
@@ -247,8 +241,6 @@ Automatice la atención con flujos personalizables que permiten interactuar con 
 ### Interoperabilidad
 APIs de conectividad para diferentes operatorias, tanto administrativas como de la industria de la salud, ya sea equipos de imágenes como de laboratorio.
 
-Soporte técnico
-
 ## Asistencia humana y personalizada.
 
 Detrás de cada uno de nuestros sistemas hay un equipo de especialistas en salud que brinda asistencia humana y personalizada. Atendemos cada consulta con compromiso y conocimiento de la operatoria de su institución, acompañándola hasta su resolución.
@@ -268,33 +260,30 @@ Mantenimiento preventivo, generando guías de procedimiento o anticipándose a l
 ### Trazabilidad
 Se documenta cada incidencia, diagnóstico, visita técnica, respuesta o solución planteada, generando una trazabilidad de cada evento.
 
-Soluciones
 ## Un sistema para cada institución.
 
 La institución y sus profesionales usan el sistema. El paciente recibe su información.
 
 ### Hospitales y Sanatorios
 Internación, guardia, ambulatorio e historia clínica.
-Turnos · Camas · Facturación
+Turnos, camas y facturación
 
 ### Laboratorios
 De la muestra al informe, con interfaces a los equipos.
-Protocolos · Informes
+Protocolos e informes
 
 ### Centros de Diagnóstico
 Del turno al informe, con control de cada paso.
-Recepción · Informes
+Recepción e informes
 
 ### Medicina Prepaga
 De la afiliación al control de cada prestación.
-Afiliación · Auditoría
+Afiliación y auditoría
 
-Clientes
 ## Más de 600 instituciones confían en Datatech.
 
 Con más de 40 años de trayectoria, las soluciones de Datatech han sido implementadas en unas 600 instituciones de salud de todo el país: hospitales públicos y privados, sanatorios, centros de diagnóstico por imágenes, laboratorios, obras sociales y prepagas.
 
-Implementación
 ## Siempre acompañando a nuestros clientes y usuarios, de manera profesional y comprometida.
 
 01
@@ -309,7 +298,6 @@ Ponemos el sistema en marcha junto a su equipo.
 ### Soporte y evolución
 Mantenimiento, adaptaciones y nuevos módulos.
 
-Contacto
 ## ¿Quiere verlo en su institución?
 
 Pida una demostración o una cotización.
