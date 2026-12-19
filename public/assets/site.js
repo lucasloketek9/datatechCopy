@@ -111,3 +111,44 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 
+
+// Products: tabs on wide screens, collapsible groups on phones.
+document.querySelectorAll('[data-ptabs]').forEach((box) => {
+  const tabs = [...box.querySelectorAll('[role="tab"]')];
+  const groups = [...box.querySelectorAll('[data-pgroup]')];
+  const wide = window.matchMedia('(min-width: 901px)');
+  let current = 0;
+  const showTab = (i, focus) => {
+    current = i;
+    tabs.forEach((t, k) => {
+      t.setAttribute('aria-selected', String(k === i));
+      t.tabIndex = k === i ? 0 : -1;
+      groups[k].hidden = k !== i;
+    });
+    if (focus) tabs[i].focus();
+  };
+  const setGroup = (g, open) => {
+    g.querySelector('.pgroup-toggle').setAttribute('aria-expanded', String(open));
+    g.querySelector('.pgroup-body').hidden = !open;
+  };
+  const apply = () => {
+    if (wide.matches) {
+      groups.forEach((g) => { g.querySelector('.pgroup-body').hidden = false; });
+      showTab(current);
+    } else {
+      groups.forEach((g) => { g.hidden = false; setGroup(g, false); });
+    }
+  };
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => showTab(i));
+    t.addEventListener('keydown', (e) => {
+      const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+      if (step) { e.preventDefault(); showTab((i + step + tabs.length) % tabs.length, true); }
+    });
+  });
+  groups.forEach((g) => g.querySelector('.pgroup-toggle').addEventListener('click', (e) => {
+    setGroup(g, e.currentTarget.getAttribute('aria-expanded') !== 'true');
+  }));
+  wide.addEventListener('change', apply);
+  apply();
+});

@@ -139,7 +139,11 @@ Distintas funcionalidades para cada entidad.
 
 Soluciones diferenciadas para cada punto de atención. Nuestros productos cumplen con la legislación vigente en materia de salud e impositiva. Toque cada una para ver el detalle.
 
-### Módulos de gestión
+Módulos de gestión
+Soluciones web y autogestión
+Otras funcionalidades
+
+Módulos de gestión18
 
 ### Administración de Prestaciones (Clínicas)
 Gestione admisiones, facturación, cuentas corrientes y honorarios de pacientes ambulatorios e internados.
@@ -195,7 +199,7 @@ Gestione socios, prestadores, autorizaciones, reintegros y facturación.
 ### Tickets
 Asigne y siga tareas internas hasta su resolución.
 
-### Soluciones web y autogestión
+Soluciones web y autogestión8
 
 ### Turnos Web
 Permita que sus pacientes saquen y cancelen turnos desde su casa o celular.
@@ -221,7 +225,7 @@ Permita a los profesionales consultar, indicar y evolucionar desde la web.
 ### Autoturnos
 Agilice la recepción con una terminal donde el paciente gestiona su propio turno.
 
-### Otras funcionalidades
+Otras funcionalidades6
 
 ### Liquidación de Honorarios
 Gestione la liquidación de honorarios de sus profesionales.

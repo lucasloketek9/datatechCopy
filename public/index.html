@@ -23,8 +23,8 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/Outfit-300-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/HankenGrotesk-400-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=b78dd30a">
-<script src="/assets/site.js?v=537b14f1" defer></script>
+<link rel="stylesheet" href="/assets/site.css?v=d20c51cd">
+<script src="/assets/site.js?v=9def71c3" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Corporation","@id":"https://www.datatech.com.ar/#organizacion","name":"Datatech S.A.","legalName":"Datatech S.A.","alternateName":"Datatech","url":"https://www.datatech.com.ar/","logo":{"@type":"ImageObject","url":"https://www.datatech.com.ar/apple-touch-icon.png","width":180,"height":180},"image":"https://www.datatech.com.ar/og.jpg","description":"Empresa argentina de software de gestión para instituciones de salud: hospitales, sanatorios, laboratorios de análisis clínicos, centros de diagnóstico y empresas de medicina prepaga. Con más de 40 años en la industria de la salud.","disambiguatingDescription":"Datatech S.A. es una empresa argentina con sede en Buenos Aires que desarrolla software de gestión para instituciones de salud. No está relacionada con otras empresas llamadas Datatech de otros países o rubros.","telephone":"+54 11 4374-1002","contactPoint":{"@type":"ContactPoint","contactType":"customer service","telephone":"+54 11 4374-1002","areaServed":"AR","availableLanguage":"es"},"address":{"@type":"PostalAddress","streetAddress":"Av. Córdoba 1184, 5º piso","postalCode":"C1055AAO","addressLocality":"Ciudad Autónoma de Buenos Aires","addressRegion":"CABA","addressCountry":"AR"},"areaServed":{"@type":"Country","name":"Argentina"},"knowsAbout":["Software de gestión hospitalaria","Sistemas para sanatorios","Sistemas para laboratorios de análisis clínicos","Sistemas para centros de diagnóstico","Sistemas para medicina prepaga","Facturación de prestaciones médico-asistenciales","Liquidación de honorarios médicos","Historia clínica","Autorizaciones en línea"],"hasCertification":{"@type":"Certification","name":"ISO 9001:2015","certificationIdentification":"9000-2878","issuedBy":{"@type":"Organization","name":"IRAM, Instituto Argentino de Normalización y Certificación","url":"https://www.iram.org.ar"}},"sameAs":["https://www.facebook.com/sistemasdatatech","https://www.linkedin.com/company/datatechsa"]},{"@type":"WebSite","@id":"https://www.datatech.com.ar/#sitio","url":"https://www.datatech.com.ar/","name":"Datatech","inLanguage":"es-AR","publisher":{"@id":"https://www.datatech.com.ar/#organizacion"}},{"@type":"WebPage","@id":"https://www.datatech.com.ar/#pagina","url":"https://www.datatech.com.ar/","name":"Software de gestión para instituciones de salud · Datatech","description":"Sistema de gestión para hospitales, sanatorios, laboratorios, centros de diagnóstico y prepagas. Receta electrónica por e-mail o WhatsApp. Más de 40 años en la industria de la salud.","inLanguage":"es-AR","isPartOf":{"@id":"https://www.datatech.com.ar/#sitio"},"about":{"@id":"https://www.datatech.com.ar/#organizacion"},"dateModified":"2026-12-19"}]}</script>
 </head>
 <body>
@@ -136,153 +136,164 @@
 </section>
 
 <section class="section" id="productos" aria-labelledby="prod-title">
-  <div class="container mod-layout">
+  <div class="container prod-layout">
     <div class="mod-head">
       <h2 class="h2" id="prod-title">Productos y <b>dispositivos.</b></h2>
       <p class="lead">Soluciones diferenciadas para cada punto de atención. Nuestros productos cumplen con la legislación vigente en materia de salud e impositiva. Toque cada una para ver el detalle.</p>
     </div>
-    <div class="prod-groups">
-      <div class="prod-group">
-        <h3 class="prod-group-title">Módulos de gestión</h3>
-        <div class="mod-list mod-list-plain">
+    <div class="prod-groups" data-ptabs>
+      <div class="ptabs" role="tablist" aria-label="Grupos de productos">
+        <button class="ptab" type="button" role="tab" id="ptab-gestion" aria-controls="pg-gestion" aria-selected="true">Módulos de gestión</button>
+        <button class="ptab" type="button" role="tab" id="ptab-web" aria-controls="pg-web" aria-selected="false" tabindex="-1">Soluciones web y autogestión</button>
+        <button class="ptab" type="button" role="tab" id="ptab-otras" aria-controls="pg-otras" aria-selected="false" tabindex="-1">Otras funcionalidades</button>
+      </div>
+      <div class="pgroup" id="pg-gestion" role="tabpanel" aria-labelledby="ptab-gestion" data-pgroup>
+        <button class="pgroup-toggle" type="button" aria-expanded="true" aria-controls="pgb-gestion"><span class="pgroup-name">Módulos de gestión</span><span class="pgroup-count">18</span><span class="mod-plus" aria-hidden="true"></span></button>
+        <div class="pgroup-body" id="pgb-gestion">
+          <div class="mod-list mod-list-plain prod-grid">
           <details class="mod-row" name="productos" open>
-            <summary><span class="mod-name">Administración de Prestaciones (Clínicas)</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Gestione admisiones, facturación, cuentas corrientes y honorarios de pacientes ambulatorios e internados.</p></div>
-          </details>
-          <details class="mod-row" name="productos">
-            <summary><span class="mod-name">PAMI</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Opere con PAMI mediante un módulo diseñado específicamente para esa obra social.</p></div>
-          </details>
-          <details class="mod-row" name="productos">
-            <summary><span class="mod-name">Autorizaciones y Rendiciones</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Autorice prestaciones en línea y envíe la facturación en el formato que requiere cada financiador.</p></div>
-          </details>
-          <details class="mod-row" name="productos">
-            <summary><span class="mod-name">Turnos y Agendas</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Organice las agendas de profesionales y servicios, con recordatorios a los pacientes por WhatsApp o correo.</p></div>
-          </details>
-          <details class="mod-row" name="productos">
-            <summary><span class="mod-name">Internaciones</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Administre ingresos, egresos y camas con información actualizada de cada sector.</p></div>
-          </details>
-          <details class="mod-row" name="productos">
-            <summary><span class="mod-name">Quirófano</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Planifique reservas, registre la actividad quirúrgica y obtenga estadísticas de uso.</p></div>
-          </details>
-          <details class="mod-row" name="productos">
-            <summary><span class="mod-name">Historia Clínica</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Registre y consulte la información clínica de cada paciente en una historia electrónica inalterable una vez declarada definitiva.</p></div>
-          </details>
-          <details class="mod-row" name="productos">
-            <summary><span class="mod-name">Laboratorio</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Controle cada orden desde la recepción del paciente hasta la emisión del protocolo.</p></div>
-          </details>
-          <details class="mod-row" name="productos">
-            <summary><span class="mod-name">Diagnóstico por Imágenes</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Gestione órdenes, informes y antecedentes de estudios vinculados a la historia clínica.</p></div>
-          </details>
-          <details class="mod-row" name="productos">
-            <summary><span class="mod-name">Prescripción digital</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Prescriba desde el sistema y permita que el paciente reciba su receta al instante por correo o WhatsApp.</p></div>
-          </details>
-          <details class="mod-row" name="productos">
-            <summary><span class="mod-name">Inventario</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Controle el stock de medicamentos e insumos en todos sus depósitos, incluidos los vencimientos.</p></div>
-          </details>
-          <details class="mod-row" name="productos">
-            <summary><span class="mod-name">Compras</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Compare precios, gestione órdenes de compra y haga seguimiento de las cuentas de proveedores.</p></div>
-          </details>
-          <details class="mod-row" name="productos">
-            <summary><span class="mod-name">Tesorería y Finanzas</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Administre cobros, pagos y fondos de la institución desde un mismo módulo.</p></div>
-          </details>
-          <details class="mod-row" name="productos">
-            <summary><span class="mod-name">Enfermería</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Registre indicaciones para pacientes internados y organice las tareas de enfermería.</p></div>
-          </details>
-          <details class="mod-row" name="productos">
-            <summary><span class="mod-name">Contabilidad General</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Lleve la contabilidad con asientos automáticos generados desde otros módulos.</p></div>
-          </details>
-          <details class="mod-row" name="productos">
-            <summary><span class="mod-name">Tablero de Comandos</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Monitoree los indicadores clave de su institución para decidir con información actualizada.</p></div>
-          </details>
-          <details class="mod-row" name="productos">
-            <summary><span class="mod-name">Prepagos</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Gestione socios, prestadores, autorizaciones, reintegros y facturación.</p></div>
-          </details>
-          <details class="mod-row" name="productos">
-            <summary><span class="mod-name">Tickets</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Asigne y siga tareas internas hasta su resolución.</p></div>
-          </details>
+              <summary><span class="mod-name">Administración de Prestaciones (Clínicas)</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Gestione admisiones, facturación, cuentas corrientes y honorarios de pacientes ambulatorios e internados.</p></div>
+            </details>
+            <details class="mod-row" name="productos">
+              <summary><span class="mod-name">PAMI</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Opere con PAMI mediante un módulo diseñado específicamente para esa obra social.</p></div>
+            </details>
+            <details class="mod-row" name="productos">
+              <summary><span class="mod-name">Autorizaciones y Rendiciones</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Autorice prestaciones en línea y envíe la facturación en el formato que requiere cada financiador.</p></div>
+            </details>
+            <details class="mod-row" name="productos">
+              <summary><span class="mod-name">Turnos y Agendas</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Organice las agendas de profesionales y servicios, con recordatorios a los pacientes por WhatsApp o correo.</p></div>
+            </details>
+            <details class="mod-row" name="productos">
+              <summary><span class="mod-name">Internaciones</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Administre ingresos, egresos y camas con información actualizada de cada sector.</p></div>
+            </details>
+            <details class="mod-row" name="productos">
+              <summary><span class="mod-name">Quirófano</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Planifique reservas, registre la actividad quirúrgica y obtenga estadísticas de uso.</p></div>
+            </details>
+            <details class="mod-row" name="productos">
+              <summary><span class="mod-name">Historia Clínica</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Registre y consulte la información clínica de cada paciente en una historia electrónica inalterable una vez declarada definitiva.</p></div>
+            </details>
+            <details class="mod-row" name="productos">
+              <summary><span class="mod-name">Laboratorio</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Controle cada orden desde la recepción del paciente hasta la emisión del protocolo.</p></div>
+            </details>
+            <details class="mod-row" name="productos">
+              <summary><span class="mod-name">Diagnóstico por Imágenes</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Gestione órdenes, informes y antecedentes de estudios vinculados a la historia clínica.</p></div>
+            </details>
+            <details class="mod-row" name="productos">
+              <summary><span class="mod-name">Prescripción digital</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Prescriba desde el sistema y permita que el paciente reciba su receta al instante por correo o WhatsApp.</p></div>
+            </details>
+            <details class="mod-row" name="productos">
+              <summary><span class="mod-name">Inventario</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Controle el stock de medicamentos e insumos en todos sus depósitos, incluidos los vencimientos.</p></div>
+            </details>
+            <details class="mod-row" name="productos">
+              <summary><span class="mod-name">Compras</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Compare precios, gestione órdenes de compra y haga seguimiento de las cuentas de proveedores.</p></div>
+            </details>
+            <details class="mod-row" name="productos">
+              <summary><span class="mod-name">Tesorería y Finanzas</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Administre cobros, pagos y fondos de la institución desde un mismo módulo.</p></div>
+            </details>
+            <details class="mod-row" name="productos">
+              <summary><span class="mod-name">Enfermería</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Registre indicaciones para pacientes internados y organice las tareas de enfermería.</p></div>
+            </details>
+            <details class="mod-row" name="productos">
+              <summary><span class="mod-name">Contabilidad General</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Lleve la contabilidad con asientos automáticos generados desde otros módulos.</p></div>
+            </details>
+            <details class="mod-row" name="productos">
+              <summary><span class="mod-name">Tablero de Comandos</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Monitoree los indicadores clave de su institución para decidir con información actualizada.</p></div>
+            </details>
+            <details class="mod-row" name="productos">
+              <summary><span class="mod-name">Prepagos</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Gestione socios, prestadores, autorizaciones, reintegros y facturación.</p></div>
+            </details>
+            <details class="mod-row" name="productos">
+              <summary><span class="mod-name">Tickets</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Asigne y siga tareas internas hasta su resolución.</p></div>
+            </details>
+          </div>
         </div>
       </div>
-      <div class="prod-group">
-        <h3 class="prod-group-title">Soluciones web y autogestión</h3>
-        <div class="mod-list mod-list-plain">
+      <div class="pgroup" id="pg-web" role="tabpanel" aria-labelledby="ptab-web" data-pgroup>
+        <button class="pgroup-toggle" type="button" aria-expanded="false" aria-controls="pgb-web"><span class="pgroup-name">Soluciones web y autogestión</span><span class="pgroup-count">8</span><span class="mod-plus" aria-hidden="true"></span></button>
+        <div class="pgroup-body" id="pgb-web">
+          <div class="mod-list mod-list-plain prod-grid">
           <details class="mod-row" name="productos">
-            <summary><span class="mod-name">Turnos Web</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Permita que sus pacientes saquen y cancelen turnos desde su casa o celular.</p></div>
-          </details>
-          <details class="mod-row" name="productos">
-            <summary><span class="mod-name">Consulta de Tickets ART</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Brinde a las ART acceso a sus siniestros y solicitudes de autorización.</p></div>
-          </details>
-          <details class="mod-row" name="productos">
-            <summary><span class="mod-name">Portal de Pacientes</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Ofrezca a sus pacientes la consulta en línea de sus informes y resultados. Adicionalmente, sus prescripciones electrónicas.</p></div>
-          </details>
-          <details class="mod-row" name="productos">
-            <summary><span class="mod-name">Portal de Profesionales</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Facilite a los médicos habilitados la consulta de historias clínicas e informes.</p></div>
-          </details>
-          <details class="mod-row" name="productos">
-            <summary><span class="mod-name">Portal de Instituciones</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Permita a los auditores consultar los informes de las prestaciones rendidas.</p></div>
-          </details>
-          <details class="mod-row" name="productos">
-            <summary><span class="mod-name">Protocolos Web</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Comparta resultados de laboratorio con pacientes, médicos y laboratorios derivantes.</p></div>
-          </details>
-          <details class="mod-row" name="productos">
-            <summary><span class="mod-name">Historia Clínica Web</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Permita a los profesionales consultar, indicar y evolucionar desde la web.</p></div>
-          </details>
-          <details class="mod-row" name="productos">
-            <summary><span class="mod-name">Autoturnos</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Agilice la recepción con una terminal donde el paciente gestiona su propio turno.</p></div>
-          </details>
+              <summary><span class="mod-name">Turnos Web</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Permita que sus pacientes saquen y cancelen turnos desde su casa o celular.</p></div>
+            </details>
+            <details class="mod-row" name="productos">
+              <summary><span class="mod-name">Consulta de Tickets ART</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Brinde a las ART acceso a sus siniestros y solicitudes de autorización.</p></div>
+            </details>
+            <details class="mod-row" name="productos">
+              <summary><span class="mod-name">Portal de Pacientes</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Ofrezca a sus pacientes la consulta en línea de sus informes y resultados. Adicionalmente, sus prescripciones electrónicas.</p></div>
+            </details>
+            <details class="mod-row" name="productos">
+              <summary><span class="mod-name">Portal de Profesionales</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Facilite a los médicos habilitados la consulta de historias clínicas e informes.</p></div>
+            </details>
+            <details class="mod-row" name="productos">
+              <summary><span class="mod-name">Portal de Instituciones</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Permita a los auditores consultar los informes de las prestaciones rendidas.</p></div>
+            </details>
+            <details class="mod-row" name="productos">
+              <summary><span class="mod-name">Protocolos Web</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Comparta resultados de laboratorio con pacientes, médicos y laboratorios derivantes.</p></div>
+            </details>
+            <details class="mod-row" name="productos">
+              <summary><span class="mod-name">Historia Clínica Web</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Permita a los profesionales consultar, indicar y evolucionar desde la web.</p></div>
+            </details>
+            <details class="mod-row" name="productos">
+              <summary><span class="mod-name">Autoturnos</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Agilice la recepción con una terminal donde el paciente gestiona su propio turno.</p></div>
+            </details>
+          </div>
         </div>
       </div>
-      <div class="prod-group">
-        <h3 class="prod-group-title">Otras funcionalidades</h3>
-        <div class="mod-list mod-list-plain">
+      <div class="pgroup" id="pg-otras" role="tabpanel" aria-labelledby="ptab-otras" data-pgroup>
+        <button class="pgroup-toggle" type="button" aria-expanded="false" aria-controls="pgb-otras"><span class="pgroup-name">Otras funcionalidades</span><span class="pgroup-count">6</span><span class="mod-plus" aria-hidden="true"></span></button>
+        <div class="pgroup-body" id="pgb-otras">
+          <div class="mod-list mod-list-plain prod-grid">
           <details class="mod-row" name="productos">
-            <summary><span class="mod-name">Liquidación de Honorarios</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Gestione la liquidación de honorarios de sus profesionales.</p></div>
-          </details>
-          <details class="mod-row" name="productos">
-            <summary><span class="mod-name">Autorrecepción</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Permita que el paciente con turno registre su llegada por sí mismo.</p></div>
-          </details>
-          <details class="mod-row" name="productos">
-            <summary><span class="mod-name">Cartel Llamador</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Ordene la sala de espera llamando a los pacientes desde una pantalla.</p></div>
-          </details>
-          <details class="mod-row" name="productos">
-            <summary><span class="mod-name">Pagos electrónicos</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Disponibilice al paciente canales seguros de cobro con las plataformas que están vigentes en el mercado.</p></div>
-          </details>
-          <details class="mod-row" name="productos">
-            <summary><span class="mod-name">BOTS</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>Automatice la atención con flujos personalizables que permiten interactuar con sus pacientes y gestionar turnos, con control de calidad y acceso directo a los datos.</p></div>
-          </details>
-          <details class="mod-row" name="productos">
-            <summary><span class="mod-name">Interoperabilidad</span><span class="mod-plus" aria-hidden="true"></span></summary>
-            <div class="mod-body mod-body-1"><p>APIs de conectividad para diferentes operatorias, tanto administrativas como de la industria de la salud, ya sea equipos de imágenes como de laboratorio.</p></div>
-          </details>
+              <summary><span class="mod-name">Liquidación de Honorarios</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Gestione la liquidación de honorarios de sus profesionales.</p></div>
+            </details>
+            <details class="mod-row" name="productos">
+              <summary><span class="mod-name">Autorrecepción</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Permita que el paciente con turno registre su llegada por sí mismo.</p></div>
+            </details>
+            <details class="mod-row" name="productos">
+              <summary><span class="mod-name">Cartel Llamador</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Ordene la sala de espera llamando a los pacientes desde una pantalla.</p></div>
+            </details>
+            <details class="mod-row" name="productos">
+              <summary><span class="mod-name">Pagos electrónicos</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Disponibilice al paciente canales seguros de cobro con las plataformas que están vigentes en el mercado.</p></div>
+            </details>
+            <details class="mod-row" name="productos">
+              <summary><span class="mod-name">BOTS</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>Automatice la atención con flujos personalizables que permiten interactuar con sus pacientes y gestionar turnos, con control de calidad y acceso directo a los datos.</p></div>
+            </details>
+            <details class="mod-row" name="productos">
+              <summary><span class="mod-name">Interoperabilidad</span><span class="mod-plus" aria-hidden="true"></span></summary>
+              <div class="mod-body mod-body-1"><p>APIs de conectividad para diferentes operatorias, tanto administrativas como de la industria de la salud, ya sea equipos de imágenes como de laboratorio.</p></div>
+            </details>
+          </div>
         </div>
       </div>
     </div>
