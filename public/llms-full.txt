@@ -1,6 +1,6 @@
 # Datatech S.A.
 
-> Empresa argentina de software de gestión para instituciones de salud. Con sede en Buenos Aires y más de 40 años en la industria de la salud. Desarrolla sistemas para hospitales y sanatorios, laboratorios de análisis clínicos, centros de diagnóstico y empresas de medicina prepaga, y presta servicios de implementación, capacitación, soporte y desarrollo. Más de 60 establecimientos asistenciales usan sus sistemas. Certificación de calidad ISO 9001:2015.
+> Empresa argentina de software de gestión para instituciones de salud. Con sede en Buenos Aires y más de 40 años en la industria de la salud. Desarrolla sistemas para hospitales y sanatorios, laboratorios de análisis clínicos, centros de diagnóstico y empresas de medicina prepaga, y presta servicios de implementación, capacitación, soporte y desarrollo. Más de 600 establecimientos asistenciales usan sus sistemas. Certificación de calidad ISO 9001:2015.
 
 No confundir con otras empresas llamadas Datatech de otros países o rubros: esta es Datatech S.A., de Buenos Aires, Argentina, especializada en software para salud.
 
@@ -30,34 +30,48 @@ Ver soluciones
 - Manejo de camas
 - Facturación
 - Historia clínica
-- Receta electrónica
 - Honorarios médicos
 - Auditoría
+- Quirófanos
+- Inventarios
+- Compras
+- Tesorería
+- Laboratorio
+- Diagnóstico por imágenes
 
-+60establecimientos de salud
++600establecimientos de salud
 
 +40años en la industria de la salud
 
 ISO 9001:2015certificación de calidad · Ver certificado
 
-### Política de la calidad
+Política de la calidad
+## Cuatro compromisos
 
-- Hacer de la satisfacción de nuestros clientes, con relación a la atención técnica, asistencia en todas las fases de su evolución así como herramientas provistas, el principal argumento comercial de nuestra empresa.
+-
+### Satisfacción del cliente
+Hacer de la satisfacción de nuestros clientes, con relación a la atención técnica, la asistencia en todas las fases de su evolución y las herramientas provistas, el principal argumento comercial de nuestra empresa.
 
-- Trabajar, a través de todas nuestras expresiones de soporte, asistencia técnica, capacitación, para el establecimiento de vínculos duraderos con nuestros clientes, logrando su máxima fidelización.
+-
+### Vínculos duraderos
+Trabajar, a través de todas nuestras expresiones de soporte, asistencia técnica y capacitación, para establecer vínculos duraderos con nuestros clientes y lograr su máxima fidelización.
 
-- Como condición necesaria, poner la máxima atención y recursos para la capacitación y formación de nuestra gente para lograr una asistencia técnica de creciente interpretación de las necesidades de los clientes y de creciente capacidad de ayuda a su desenvolvimiento.
+-
+### Formación de nuestra gente
+Poner la máxima atención y recursos en la capacitación y formación de nuestro equipo, para lograr una asistencia técnica que interprete cada vez mejor las necesidades de los clientes y los ayude cada vez más en su desenvolvimiento.
 
-- Sostener un firme compromiso con la mejora continua de nuestros procesos, servicios y productos así como con la del Sistema de Gestión de la Calidad.
+-
+### Mejora continua
+Sostener un firme compromiso con la mejora continua de nuestros procesos, servicios y productos, así como del Sistema de Gestión de la Calidad.
 
 Por qué Datatech
 ## Automatización de los procesos, de manera ágil y controlada.
 
 ### Una sola plataforma
-Turnos, atención, internación, facturación y honorarios, todo conectado.
+Turnos, atención, internación, facturación y honorarios, quirófanos, inventarios, compras, tesorería, laboratorio, diagnóstico por imágenes, todo conectado.
 
-### Receta electrónica
-El profesional prescribe y el paciente la recibe al instante, por e-mail o WhatsApp.
+### Interoperabilidad
+Conexión segura con financiadores, equipos médicos y otros sistemas de salud.
 
 ### Celular o computadora
 Desde el dispositivo móvil o desde la computadora, profesionales y pacientes pueden realizar las gestiones más relevantes.
@@ -65,136 +79,194 @@ Desde el dispositivo móvil o desde la computadora, profesionales y pacientes pu
 ### E-mail o WhatsApp
 Recordatorios, indicaciones e informes de laboratorio y diagnóstico llegan al paciente.
 
-### Se carga una vez
-Cada dato acompaña al paciente del turno a la facturación.
+### Se ingresa una vez
+Cada dato acompaña al paciente desde el turno hasta la atención y su auditoría.
 
 ### Soporte especializado
-Un equipo que conoce el sector salud, con certificación ISO 9001.
-
-Receta electrónica
-
-## La receta llega sola, por e-mail o WhatsApp.
-
-El profesional prescribe por nuestra plataforma y el paciente la recibe al instante, ya sea por e-mail o WhatsApp.
-
--
-### El profesional prescribe
-Por nuestra plataforma, durante la consulta.
-
--
-### El sistema la envía
-De inmediato, en el momento de la emisión.
-
--
-### El paciente la recibe
-Por e-mail o WhatsApp, y también la encuentra en el portal del paciente.
+Un equipo con mucha experiencia, que conoce la asistencia sanitaria y aporta soluciones para optimizar el día a día de la institución, combinando atención ágil y multicanal, con certificación ISO 9001.
 
 Funcionalidades
 
 ## Qué hace el sistema.
 
-Distintos módulos que comparten la misma información. Toque cada uno para ver el detalle.
+Distintas funcionalidades para cada entidad.
 
-### 01Turnos y admisiónMenos filas en la recepción.
-Turnos web, autoadmisión con credencial y recepción en un mismo circuito.
+### Pacientes
 
-- Turnos web: el paciente reserva, consulta y cancela
-- Autoadmisión con credencial
-- Consultorios con cola de espera
+- Admisión
+- Posibilidad de pagos electrónicos
+- Cartelería orientativa
+- Auto recepción (tótem)
+- Autogestión
+- Bot
+- Informes
+- Prescripciones médicas
+- Turnos
 
-### 02Historia clínicaToda la historia del paciente, en un lugar.
-Cada consulta, internación y estudio queda registrado para el equipo de salud.
+### Profesionales
 
-- Consultas médicas e internaciones
-- Protocolos de laboratorio y estudios
-- Medicación por nombre comercial y por droga
+- Historias clínicas
+- Enfermería
+- Indicaciones médicas
+- Honorarios médicos
+- Manejo de agenda
 
-### 03Receta electrónicaLlega sola al paciente.
-El profesional la emite y el paciente la recibe en el momento.
+### Financiadores
 
-- Emisión desde el sistema Datatech
-- Envío inmediato por e-mail o WhatsApp
-- Disponible en el portal del paciente
+- Facturación
+- Envío de HC digital
+- Auditoría médica
+- Portal
+- ART
+- Rendiciones
+- Turnos para sus afiliados
 
-### 04Internación y guardiaCamas y pacientes, siempre al día.
-El sistema sigue al paciente desde la admisión hasta el alta.
+### Backoffice
 
-- Manejo de camas
-- Pacientes internados y ambulatorios
-- Guardia y consultorios
-
-### 05FacturaciónFacturar mejor, con menos débitos.
-Lo realizado se factura según las reglas de cada obra social y prepaga.
-
-- Facturación a obras sociales y prepagas
-- Autorizaciones en línea
-- Cuentas corrientes e importe a cobrar al paciente
-
-### 06HonorariosLiquidados donde se factura.
-La liquidación sale de las mismas prestaciones facturadas.
-
-- Liquidación en distintas modalidades
-- Cuentas corrientes de profesionales
-- Caja, bancos e interfaces contables
-
-### 07Laboratorio y diagnósticoDe la muestra al informe.
-Laboratorios y centros de diagnóstico, conectados con el resto del sistema.
-
-- Interfaces con equipos de laboratorio
-- Control de pacientes en áreas técnicas
-- Informes al paciente por e-mail o WhatsApp
-
-### 08Información de gestiónDatos claros para decidir.
-Cada módulo genera estadísticas para la dirección.
-
-- Estadísticas por área
-- Tablero de comando por unidad
-- Información de varias sedes, consolidada
+- Tesorería y finanzas
+- Facturación
+- Inventarios
+- Compras
+- Contabilidad
+- Turnos y agendas
+- Pacientes internados
+- Administración de pisos
+- Administración de prestaciones
+- Laboratorio y diagnóstico
+- Liquidación de honorarios médicos
+- Trámites y tickets
+- Información de gestión
+- Administración de quirófanos
+- Interoperabilidad
 
 Productos
 
 ## Productos y dispositivos.
 
-Soluciones diferenciadas para cada punto de atención. Toque cada una para ver el detalle.
+Soluciones diferenciadas para cada punto de atención. Nuestros productos cumplen con la legislación vigente en materia de salud e impositiva. Toque cada una para ver el detalle.
 
-### 01PortalesAutogestión para cada entidad.
+### Módulos de gestión
 
-- Pacientes
-- Profesionales
-- Instituciones
-- Prepagos
+### Administración de Prestaciones (Clínicas)
+Gestione admisiones, facturación, cuentas corrientes y honorarios de pacientes ambulatorios e internados.
 
-### 02Tótems de atención
+### PAMI
+Opere con PAMI mediante un módulo diseñado específicamente para esa obra social.
 
-- Identificación de manera autónoma
-- Autogestión
-- Optimización de tiempos de recepción
+### Autorizaciones y Rendiciones
+Autorice prestaciones en línea y envíe la facturación en el formato que requiere cada financiador.
 
-### 03Tableros llamadores
+### Turnos y Agendas
+Organice las agendas de profesionales y servicios, con recordatorios a los pacientes por WhatsApp o correo.
 
-- Información de los consultorios presentada de manera práctica
-- Complementos de audio
+### Internaciones
+Administre ingresos, egresos y camas con información actualizada de cada sector.
 
-### 04BOTS
+### Quirófano
+Planifique reservas, registre la actividad quirúrgica y obtenga estadísticas de uso.
 
-- Flujos de atención customizables
-- BOTS con flujos que permiten intercambiar información con el paciente
-- Transacciones de gestión y otorgamiento de turnos
-- Control de calidad de la actividad originada en los BOTS
-- Acceso al modelado de datos de manera directa
+### Historia Clínica
+Registre y consulte la información clínica de cada paciente en una historia electrónica inalterable una vez declarada definitiva.
 
-### 05Pasarela de pagos electrónicos
+### Laboratorio
+Controle cada orden desde la recepción del paciente hasta la emisión del protocolo.
 
-- Menor tiempo en la atención administrativa
-- Canales seguros de cobro
-- Comunicación con las plataformas vigentes en el mercado
+### Diagnóstico por Imágenes
+Gestione órdenes, informes y antecedentes de estudios vinculados a la historia clínica.
 
-06APIs de conectividad
+### Prescripción digital
+Prescriba desde el sistema y permita que el paciente reciba su receta al instante por correo o WhatsApp.
 
-### 07Laboratorio
+### Inventario
+Controle el stock de medicamentos e insumos en todos sus depósitos, incluidos los vencimientos.
 
-- Interfaces directas con equipos de laboratorio que permiten la solicitud y lectura de resultados de manera ágil y efectiva
-- Más de 10 equipos de diferentes marcas conectados en línea
+### Compras
+Compare precios, gestione órdenes de compra y haga seguimiento de las cuentas de proveedores.
+
+### Tesorería y Finanzas
+Administre cobros, pagos y fondos de la institución desde un mismo módulo.
+
+### Enfermería
+Registre indicaciones para pacientes internados y organice las tareas de enfermería.
+
+### Contabilidad General
+Lleve la contabilidad con asientos automáticos generados desde otros módulos.
+
+### Tablero de Comandos
+Monitoree los indicadores clave de su institución para decidir con información actualizada.
+
+### Prepagos
+Gestione socios, prestadores, autorizaciones, reintegros y facturación.
+
+### Tickets
+Asigne y siga tareas internas hasta su resolución.
+
+### Soluciones web y autogestión
+
+### Turnos Web
+Permita que sus pacientes saquen y cancelen turnos desde su casa o celular.
+
+### Consulta de Tickets ART
+Brinde a las ART acceso a sus siniestros y solicitudes de autorización.
+
+### Portal de Pacientes
+Ofrezca a sus pacientes la consulta en línea de sus informes y resultados. Adicionalmente, sus prescripciones electrónicas.
+
+### Portal de Profesionales
+Facilite a los médicos habilitados la consulta de historias clínicas e informes.
+
+### Portal de Instituciones
+Permita a los auditores consultar los informes de las prestaciones rendidas.
+
+### Protocolos Web
+Comparta resultados de laboratorio con pacientes, médicos y laboratorios derivantes.
+
+### Historia Clínica Web
+Permita a los profesionales consultar, indicar y evolucionar desde la web.
+
+### Autoturnos
+Agilice la recepción con una terminal donde el paciente gestiona su propio turno.
+
+### Otras funcionalidades
+
+### Liquidación de Honorarios
+Gestione la liquidación de honorarios de sus profesionales.
+
+### Autorrecepción
+Permita que el paciente con turno registre su llegada por sí mismo.
+
+### Cartel Llamador
+Ordene la sala de espera llamando a los pacientes desde una pantalla.
+
+### Pagos electrónicos
+Disponibilice al paciente canales seguros de cobro con las plataformas que están vigentes en el mercado.
+
+### BOTS
+Automatice la atención con flujos personalizables que permiten interactuar con sus pacientes y gestionar turnos, con control de calidad y acceso directo a los datos.
+
+### Interoperabilidad
+APIs de conectividad para diferentes operatorias, tanto administrativas como de la industria de la salud, ya sea equipos de imágenes como de laboratorio.
+
+Soporte técnico
+
+## Asistencia humana y personalizada.
+
+Detrás de cada uno de nuestros sistemas hay un equipo de especialistas en salud que brinda asistencia humana y personalizada. Atendemos cada consulta con compromiso y conocimiento de la operatoria de su institución, acompañándola hasta su resolución.
+
+### Atención multicanal
+Atención multicanal, mediante teléfono, mensajería o correo electrónico que lo derivará al profesional más indicado para su consulta.
+
+### Acompañamiento continuo
+Nuestra prioridad es que nuestros clientes aprovechen al máximo nuestros productos y resuelvan las dificultades que puedan presentarse. Además, los acompañamos en la implementación eficiente de las novedades del mercado y de las mejoras que incorporamos continuamente a nuestras soluciones.
+
+### Lenguaje claro
+Interpretación de las necesidades del cliente, o bien el planteo de un problema y, frente a ello, explicaremos los pasos a seguir en un lenguaje claro y comprensible para el usuario.
+
+### Mantenimiento preventivo
+Mantenimiento preventivo, generando guías de procedimiento o anticipándose a las novedades del mercado de la salud.
+
+### Trazabilidad
+Se documenta cada incidencia, diagnóstico, visita técnica, respuesta o solución planteada, generando una trazabilidad de cada evento.
 
 Soluciones
 ## Un sistema para cada institución.
@@ -218,18 +290,9 @@ De la afiliación al control de cada prestación.
 Afiliación · Auditoría
 
 Clientes
-## Más de 60 instituciones confían en Datatech.
+## Más de 600 instituciones confían en Datatech.
 
-### Fundación Médica de Río Negro y Neuquén
-
-### Clínica Bessone
-San Miguel
-
-### Sanatorio de la Providencia
-Buenos Aires
-
-### Instituto Modelo de Cardiología
-Córdoba
+Con más de 40 años de trayectoria, las soluciones de Datatech han sido implementadas en unas 600 instituciones de salud de todo el país: hospitales públicos y privados, sanatorios, centros de diagnóstico por imágenes, laboratorios, obras sociales y prepagas.
 
 Implementación
 ## Siempre acompañando a nuestros clientes y usuarios, de manera profesional y comprometida.
