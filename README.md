@@ -14,7 +14,7 @@ src/pages/        una página por archivo: un comentario con los datos de la pá
   trabaje.html    Trabaje con nosotros
   404.html        página no encontrada
 src/partials/     partes comunes: head, encabezado y pie
-build.mjs         arma cada página, agrega los datos para buscadores y escribe public/, sitemap.xml, llms.txt
+build.mjs         arma cada página, agrega los datos para buscadores y escribe public/ y sitemap.xml
 public/           el sitio listo para publicar (lo genera build.mjs, junto con los archivos fijos)
   assets/site.css   estilos
   assets/site.js    menú del celular, pestañas de productos y envío de formularios

@@ -198,7 +198,8 @@ section[id] { scroll-margin-top: 84px; }
 .ticks-cols li { break-inside: avoid; margin-bottom: 10px; font-size: 15px; line-height: 1.45; color: var(--slate); }
 
 /* Products: tabs and two columns on wide screens; on phones each group collapses (see site.js). */
-.prod-layout .mod-head { max-width: 760px; }
+/* The products heading sits above a full-width list, so it scrolls with the page instead of sticking. */
+.prod-layout .mod-head { position: static; max-width: 760px; }
 .prod-groups { display: grid; gap: 40px; }
 .ptabs { display: flex; flex-wrap: wrap; gap: 4px 28px; margin-bottom: 8px; border-bottom: 1px solid var(--rule); }
 .ptab { position: relative; padding: 12px 0 14px; border: 0; background: none; font: 500 16px/1.3 var(--f-display); color: var(--slate); cursor: pointer; }
